@@ -1,0 +1,11 @@
+{
+  "servers": [
+    {
+      "id": "fetch",
+      "label": "Web fetch",
+      "description": "Fetches public URLs and returns simplified markdown (mcp-server-fetch via uvx).",
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    }
+  ]
+}

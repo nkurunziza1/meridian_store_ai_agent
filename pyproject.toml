@@ -1,0 +1,17 @@
+[project]
+name = "mcp-chat-stack"
+version = "0.1.0"
+description = "Week 2-style OpenAI Agents + MCP with FastAPI backend and React (atomic design) chat UI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-dotenv>=1.0.0",
+    "openai-agents>=0.0.15",
+    "openai>=1.68.0",
+    "mcp[cli]>=1.5.0",
+]
+
+[tool.uv]
+package = false

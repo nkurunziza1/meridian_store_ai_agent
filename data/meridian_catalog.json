@@ -1,0 +1,73 @@
+{
+  "company": {
+    "name": "Meridian Electronics",
+    "legal_name": "Meridian Electronics Ltd",
+    "headquarters": "Kigali, Rwanda",
+    "markets": ["East Africa", "EU retail partners", "online"],
+    "summary": "Meridian Electronics designs and distributes compact consumer electronics and semi-pro accessories for mobile, desk, and travel use. We focus on clear specs, honest pricing, and two-year warranty on most catalog items.",
+    "support_email": "care@meridian-electronics.example",
+    "warranty_months_default": 24
+  },
+  "products": [
+    {
+      "id": "ME-ANC900",
+      "sku": "ME-ANC900-BLK",
+      "name": "Aurora ANC 900",
+      "category": "Audio",
+      "price_usd": 189,
+      "currency": "USD",
+      "in_stock": true,
+      "summary": "Hybrid active noise cancellation earbuds with 40-hour case battery and multipoint Bluetooth 5.3."
+    },
+    {
+      "id": "ME-DK01",
+      "sku": "ME-DK01-SLV",
+      "name": "DeskLink USB-C hub",
+      "category": "Connectivity",
+      "price_usd": 64,
+      "currency": "USD",
+      "in_stock": true,
+      "summary": "Seven-port USB-C hub with 100W pass-through charging, two USB-A 10Gbps, HDMI 2.1 4K120, SD/microSD UHS-II."
+    },
+    {
+      "id": "ME-PWR45",
+      "sku": "ME-PWR45-WHT",
+      "name": "VoltFold 45W GaN",
+      "category": "Power",
+      "price_usd": 39,
+      "currency": "USD",
+      "in_stock": true,
+      "summary": "Foldable prongs, single USB-C PD 45W profile for phones, tablets, and ultraportables."
+    },
+    {
+      "id": "ME-MIC-LP",
+      "sku": "ME-MIC-LP-01",
+      "name": "LumenPod clip mic",
+      "category": "Audio",
+      "price_usd": 79,
+      "currency": "USD",
+      "in_stock": false,
+      "summary": "Cardioid USB-C clip microphone with shock mount and foam windscreen for field recording."
+    },
+    {
+      "id": "ME-RTK-G1",
+      "sku": "ME-RTK-G1",
+      "name": "GridOne mesh router",
+      "category": "Networking",
+      "price_usd": 149,
+      "currency": "USD",
+      "in_stock": true,
+      "summary": "Wi-Fi 6E dual-unit mesh starter; WPA3, local web admin, no subscription telemetry."
+    },
+    {
+      "id": "ME-LCD-13",
+      "sku": "ME-LCD-13",
+      "name": "Clarity 13 portable display",
+      "category": "Displays",
+      "price_usd": 259,
+      "currency": "USD",
+      "in_stock": true,
+      "summary": "13.3\" 2560x1600 IPS USB-C display with aluminum stand cover, HDR400, factory calibrated ΔE<2."
+    }
+  ]
+}
