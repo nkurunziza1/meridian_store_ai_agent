@@ -1,4 +1,4 @@
-# MCP chat stack (Week 2 + Week 6 pattern)
+# MCP chat stack 
 
 Minimal **FastAPI** backend plus **React (Vite + TypeScript)** frontend using **atomic design** (atoms → molecules → organisms → templates → pages).
 
